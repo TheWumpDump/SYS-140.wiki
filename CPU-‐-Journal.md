@@ -1,0 +1,3 @@
+1. To perform functions on data in a CPU, it must be categorized and broken up for calculation.
+2. While being worked on actively, data goes into the ALU, but the data itself is typically held in registers when it's either about to be worked on or is just being sent back out. I'm honestly unsure which is the correct answer here.
+3. Flags help identify certain information about a given piece of data; common flags include a number being zero, being negative, or overflowing the current data size (e.g. an 8-bit calculation equaling a number >64)
