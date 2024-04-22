@@ -1,0 +1,4 @@
+* Power On Self Test codes, or POST codes, are 2-digit hex codes used to run diagnostic tests when a computer first boots up, mostly to check for hardware issues.
+* Binary In/Out System, or BIOS, is the lowest layer of user interface a computer boots into. It typically has minimal or no GUI and is used to mess with internal settings like boot drives and the like. It is accessed by pressing a key (usually one of the function keys or delete) while the PC is booting up.
+* Thin clients connect (remotely) to a server to do most of their work, while thick clients often have a server built-in to the system itself.
+* When selecting a power supply, the wattage and voltage are critical as well as the power rating. If it can’t supply enough power, bad things happen. If it oversupplies power, bad things happen.
