@@ -1,0 +1,2 @@
+1. Task Scheduler can be used to, for lack of a better term, set a time bomb to execute malicious code long after the hacker has left the system (physically or digitally) and thus give them way more time to cover their tracks.
+2. Event Viewer can be used to check for errors, warnings, or just general system messages that are from a certain time range, like the time when an incident occurred.
